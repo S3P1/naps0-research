@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Términos de uso (EULA) · Naps0</title>
+  <meta name="description" content="Contrato de licencia de usuario final de la aplicación Naps0.">
+  <meta name="theme-color" content="#020503">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
+  <style>
+    @font-face { font-family:'Inter'; font-style:normal; font-weight:100 900; font-display:swap; src:url('./fonts/inter-var.woff2') format('woff2'); }
+    @font-face { font-family:'DM Mono'; font-style:normal; font-weight:300; font-display:swap; src:url('./fonts/dm-mono-300.woff2') format('woff2'); }
+    @font-face { font-family:'DM Mono'; font-style:normal; font-weight:400; font-display:swap; src:url('./fonts/dm-mono-400.woff2') format('woff2'); }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:#020503; --bg-mid:#080F0A; --bg-green:#0D2016;
+      --border:rgba(255,255,255,0.08); --border2:rgba(255,255,255,0.16);
+      --text:#e8e8e8; --text2:rgba(255,255,255,0.62); --text3:rgba(255,255,255,0.30);
+      --cN:#D4A000; --ca:#BA4A00; --cp:#C0392B; --cs:#7B3FA0; --c0:#ffffff;
+      --fi:'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      --fm:'DM Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+      --max:760px;
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg); color: var(--text);
+      font-family: var(--fm); font-size: 14px; font-weight: 300; line-height: 1.75;
+      -webkit-font-smoothing: antialiased; overflow-x: hidden;
+    }
+    body::before {
+      content:''; position: fixed; inset: 0; z-index: 0;
+      background: radial-gradient(ellipse 90% 60% at 50% 0%, var(--bg-green) 0%, var(--bg-mid) 40%, var(--bg) 75%);
+    }
+    .wrap { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 clamp(1.25rem, 5vw, 2rem); position: relative; z-index: 1; }
+
+    header { border-bottom: 1px solid var(--border); padding: 1.4rem 0; }
+    header .wrap { display: flex; align-items: center; justify-content: space-between; }
+    .logo {
+      font-family: var(--fi); font-weight: 900; font-size: 22px;
+      letter-spacing: 0; font-kerning: none; font-optical-sizing: none; text-decoration: none;
+      display: inline-flex; align-items: baseline; line-height: 1;
+    }
+    .logo .lN { color: var(--cN); margin-right: -0.0606em; }
+    .logo .lA { color: var(--ca); margin-right: -0.0897em; }
+    .logo .lP { color: var(--cp); margin-right: -0.0560em; }
+    .logo .lS { color: var(--cs); margin-right: -0.0600em; }
+    .logo .l0 { color: var(--c0); }
+
+    main { padding: 3rem 0 5rem; }
+    .page-title {
+      font-family: var(--fi); font-weight: 800; font-size: clamp(1.5rem, 4vw, 2rem);
+      color: var(--c0); line-height: 1.2; margin-bottom: 0.5rem;
+    }
+    .page-meta {
+      font-size: 11px; color: var(--text3); letter-spacing: 0.08em;
+      text-transform: uppercase; margin-bottom: 2.5rem;
+    }
+
+    .section { margin-bottom: 2rem; }
+    h2 {
+      font-family: var(--fi); font-weight: 700; font-size: 1rem;
+      color: var(--c0); margin-bottom: 0.75rem; padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    p { color: var(--text2); margin-bottom: 0.9rem; }
+    p:last-child { margin-bottom: 0; }
+
+    .intro { margin-bottom: 2rem; }
+    .intro p { color: var(--text2); }
+
+    .id-block {
+      background: rgba(255,255,255,0.03); border: 1px solid var(--border);
+      border-radius: 8px; padding: 1rem 1.25rem; margin: 1.25rem 0;
+    }
+    .id-block p { margin: 0; font-size: 13px; }
+    .id-block strong { color: var(--text); }
+
+    ol.restrictions { padding-left: 1.25rem; color: var(--text2); }
+    ol.restrictions li { margin-bottom: 0.6rem; }
+
+    .notice {
+      background: rgba(192,57,43,0.08); border: 1px solid rgba(192,57,43,0.25);
+      border-radius: 8px; padding: 1rem 1.25rem; margin: 1.25rem 0;
+    }
+    .notice p { margin: 0; font-size: 13px; color: var(--text2); }
+
+    footer {
+      border-top: 1px solid var(--border); padding: 2rem 0;
+      text-align: center; color: var(--text3); font-size: 11px; letter-spacing: 0.06em;
+    }
+    footer a { color: var(--text3); text-decoration: underline; }
+    footer a:hover { color: var(--text2); }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="/" class="logo" aria-label="Naps0">
+      <span class="lN">N</span><span class="lA">a</span><span class="lP">p</span><span class="lS">s</span><span class="l0">0</span>
+    </a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <h1 class="page-title">Términos de uso</h1>
+    <p class="page-meta">EULA &mdash; Contrato de licencia de usuario final &mdash; Versión 1.0 &mdash; Diciembre 2026</p>
+
+    <div class="intro">
+      <p>El presente Contrato de licencia de usuario final (en adelante, el «EULA» o el «Contrato») regula las condiciones bajo las cuales Alberto Fernández Herrero (en adelante, el «Titular») concede al usuario final (en adelante, el «Usuario») el derecho de uso de la aplicación móvil NAPS0 (en adelante, la «App»), incluidos su software, interfaces, modelos de inteligencia artificial, parámetros, recursos gráficos, sonoros y de datos, y toda la documentación asociada.</p>
+
+      <div class="id-block">
+        <p><strong>Identificación del Titular:</strong> Alberto Fernández Herrero, 51109683A, con domicilio en C/ Andino 2, 2 D, Cartagena, 30202, España y dirección de contacto <a href="mailto:contact@naps0.com" style="color:var(--text2)">contact@naps0.com</a>. La información legal adicional exigible se facilitará de forma accesible y permanente cuando resulte aplicable la Ley 34/2002.</p>
+      </div>
+
+      <p>La aceptación de este EULA se realizará mediante una acción afirmativa expresa, previa al acceso sujeto a licencia, con posibilidad de consultar y conservar su contenido. La mera utilización de la App no sustituye la aceptación expresa cuando esta sea exigible.</p>
+    </div>
+
+    <div class="section">
+      <h2>1. Concesión de licencia</h2>
+      <p>El Titular concede al Usuario una licencia de uso personal, no exclusiva, intransferible y revocable para instalar y utilizar la App en los dispositivos móviles de los que el Usuario sea titular o legítimo poseedor, y únicamente para fines personales y no comerciales. Esta licencia no supone en ningún caso la venta de la App ni la transmisión de derecho de propiedad alguno sobre la misma, sino exclusivamente la autorización de uso en los términos aquí previstos.</p>
+      <p>La revocación de la licencia deberá fundarse en las causas previstas en este Contrato y ejercerse respetando los derechos imperativos del Usuario, incluidos los derivados de la contratación de contenidos o servicios digitales.</p>
+    </div>
+
+    <div class="section">
+      <h2>2. Restricciones de uso</h2>
+      <p>En la medida permitida por la ley aplicable, el Usuario se obliga a no realizar, directa o indirectamente, ni permitir que terceros realicen, las siguientes conductas:</p>
+      <ol class="restrictions" type="a">
+        <li>aplicar ingeniería inversa, descompilar o desensamblar la App, ni intentar de cualquier otro modo derivar su código fuente, su estructura interna o la lógica de sus modelos, salvo en los supuestos autorizados por la normativa imperativa sobre programas de ordenador, en particular los previstos en los artículos 100 y concordantes del texto refundido de la Ley de Propiedad Intelectual;</li>
+        <li>extraer, copiar, reproducir o reutilizar los modelos de inteligencia artificial, sus pesos o parámetros, o cualesquiera otros recursos (assets) de la App, en todo o en parte, salvo cuando exista autorización del Titular o habilitación legal;</li>
+        <li>eludir, desactivar, neutralizar o interferir con las medidas técnicas de protección de la App, incluido el cifrado de los modelos, salvo actuación expresamente permitida por normas imperativas;</li>
+        <li>redistribuir, ceder, arrendar, prestar, sublicenciar, revender o poner de cualquier forma la App a disposición de terceros;</li>
+        <li>modificar, adaptar, traducir o crear obras derivadas de la App o de cualquiera de sus componentes, sin perjuicio de los actos que la legislación autorice al usuario legítimo y no permita prohibir contractualmente.</li>
+      </ol>
+    </div>
+
+    <div class="section">
+      <h2>3. Titularidad de la propiedad intelectual e industrial</h2>
+      <p>Todos los derechos de propiedad intelectual e industrial sobre la App, su código, su arquitectura, sus interfaces, sus modelos de inteligencia artificial y parámetros, así como los secretos empresariales asociados, corresponden en exclusiva al Titular o, en su caso, a los legítimos licenciantes de este. La licencia concedida en virtud de este EULA no transfiere al Usuario titularidad ni derecho de propiedad alguno sobre dichos elementos, quedando reservados al Titular todos los derechos no otorgados expresamente.</p>
+      <p>La anterior reserva se entenderá sin perjuicio de los derechos que correspondan a terceros sobre componentes incorporados a la App y de las licencias de software de terceros u otras licencias aplicables, que deberán respetarse y facilitarse cuando proceda.</p>
+    </div>
+
+    <div class="section">
+      <h2>4. Aviso de secreto empresarial</h2>
+      <p>Los modelos de inteligencia artificial de la App y sus parámetros podrán estar protegidos como secretos empresariales en la medida en que concurran los requisitos del artículo 1 de la Ley 1/2019, de 20 de febrero, de Secretos Empresariales, incluido que la información sea secreta, tenga valor empresarial por ser secreta y haya sido objeto de medidas razonables para mantenerla en secreto. Queda prohibida su obtención, utilización o revelación ilícita conforme a dicha Ley, sin perjuicio de los supuestos de obtención lícita y las excepciones legalmente previstas. El incumplimiento podrá dar lugar a las acciones que legalmente correspondan.</p>
+    </div>
+
+    <div class="section">
+      <h2>5. Ausencia de finalidad médica</h2>
+      <div class="notice">
+        <p>NAPS0 se presenta como una herramienta informativa de apoyo a la crianza y no está concebida para emitir diagnósticos ni indicar tratamientos. Sus resultados son orientativos y no sustituyen la valoración de profesionales sanitarios. Ante signos de alarma relativos a la salud de un bebé, el Usuario debe acudir a un profesional sanitario y, si existe una urgencia, a los servicios de emergencia.</p>
+      </div>
+      <p>La calificación de la App como producto sanitario o no sanitario dependerá de su finalidad prevista, funcionalidades reales, materiales promocionales y normativa aplicable, incluido el Reglamento (UE) 2017/745; la presente declaración contractual no determina por sí sola dicha calificación.</p>
+    </div>
+
+    <div class="section">
+      <h2>6. Privacidad</h2>
+      <p>El procesamiento del audio se realiza íntegramente en el dispositivo del Usuario y no se transmite fuera de él.</p>
+      <p>El tratamiento de datos personales que, en su caso, se realice a través de la App se describe en la <a href="/privacidad.html" style="color:var(--text2)">Política de Privacidad</a>, que debe ser accesible mediante un enlace funcional e identificable antes de la recogida de datos correspondiente, con la información exigida por los artículos 12 a 14 del RGPD, según proceda. La aceptación de este EULA no equivale al consentimiento para tratamientos de datos que requieran una manifestación específica de voluntad.</p>
+      <p>El presente EULA no sustituye la Política de Privacidad ni puede restringir los derechos reconocidos por la normativa de protección de datos. En caso de discrepancia, prevalecerán las disposiciones legales imperativas.</p>
+    </div>
+
+    <div class="section">
+      <h2>7. Condiciones económicas</h2>
+      <p>La App se ofrece bajo un modelo con periodo de prueba gratuito de diez (10) días. Transcurrido dicho periodo, el desbloqueo del uso completo de la App requiere un único pago de <strong style="color:var(--text)">nueve euros con noventa y nueve céntimos (9,99 EUR)</strong>. Se trata de un pago único: la App NO incorpora suscripción, cuota periódica, renovación automática ni cobro recurrente de ninguna clase. El pago se tramita a través de la plataforma de distribución de aplicaciones correspondiente (por ejemplo, Google Play), quedando su gestión sujeta a las condiciones de dicha plataforma.</p>
+      <p>Antes de contratar se informará de forma clara del precio total, impuestos incluidos, de las funcionalidades incluidas, compatibilidad y requisitos técnicos relevantes, y de la duración del acceso que se ofrece tras el pago. Las condiciones de la plataforma de pago no excluyen los derechos legales del consumidor frente al empresario responsable del suministro.</p>
+      <p>Cuando exista derecho legal de desistimiento se facilitará la información y el procedimiento para ejercerlo. Su eventual pérdida en el suministro de contenido digital no prestado en soporte material exigirá el cumplimiento efectivo de los requisitos del artículo 103.m) del texto refundido de la Ley General para la Defensa de los Consumidores y Usuarios; no se presume por la descarga, el pago o la aceptación genérica de este EULA.</p>
+    </div>
+
+    <div class="section">
+      <h2>8. Garantías legales y funcionamiento</h2>
+      <p>Sin perjuicio de que puedan producirse errores técnicos o interrupciones, el Titular responderá de la conformidad de los contenidos o servicios digitales suministrados en los términos imperativos de la normativa de consumidores y usuarios. El Usuario conservará, cuando proceda, sus derechos a la puesta en conformidad, reducción del precio, resolución contractual e indemnización de daños y perjuicios.</p>
+      <p>El Titular facilitará las actualizaciones, incluidas las de seguridad, que legalmente procedan durante el periodo exigible, e informará al Usuario en los casos previstos por la normativa. No se garantiza un funcionamiento absolutamente ininterrumpido, siempre que ello no implique limitar los derechos legales de conformidad.</p>
+    </div>
+
+    <div class="section">
+      <h2>9. Limitación de responsabilidad</h2>
+      <p>La responsabilidad del Titular se determinará conforme a la normativa aplicable y no podrá excluirse ni limitarse respecto de los derechos imperativos del consumidor, los daños personales, el dolo o aquellos otros supuestos en que la ley prohíba dicha exclusión o limitación. No se establece una exclusión general de daños por la mera calificación de estos como indirectos, especiales o consecuenciales.</p>
+    </div>
+
+    <div class="section">
+      <h2>10. Terminación</h2>
+      <p>El presente EULA permanecerá en vigor mientras subsista el derecho de uso de la App. El incumplimiento grave y acreditado por el Usuario de las obligaciones esenciales de las cláusulas 2 ó 4 podrá justificar la resolución de la licencia conforme a la legislación aplicable. Cuando el incumplimiento sea subsanable, el Titular concederá, con carácter general, un plazo razonable de subsanación, salvo que la gravedad de la conducta justifique una actuación inmediata.</p>
+      <p>La terminación no afectará a derechos adquiridos, reembolsos o remedios legales que correspondan al Usuario, ni impedirá el ejercicio de sus derechos sobre datos personales. Tras la resolución válida, cesará el derecho de utilización de la App. Las estipulaciones que deban subsistir por su naturaleza continuarán aplicándose únicamente en la medida legalmente admisible.</p>
+    </div>
+
+    <div class="section">
+      <h2>11. Ley aplicable y fuero</h2>
+      <p>El presente EULA se rige por la legislación española. Para la resolución de cualquier controversia derivada de este Contrato, las partes se someten a los juzgados y tribunales que resulten competentes conforme a la normativa aplicable en materia de protección de los consumidores y usuarios.</p>
+    </div>
+
+    <div class="section">
+      <h2>12. Aceptación y modificaciones</h2>
+      <p>El Usuario acepta este EULA mediante una acción afirmativa expresa (por ejemplo, una casilla no premarcada y un botón de aceptación) una vez que se le haya facilitado acceso al texto completo en formato consultable y conservable. Se registrará la versión aceptada y la fecha de aceptación, en la medida necesaria y conforme a la Política de Privacidad.</p>
+      <p>Las modificaciones contractuales se comunicarán de forma clara con antelación razonable cuando afecten a las condiciones de uso. No se entenderán aceptadas por el mero uso continuado si legalmente se exige aceptación expresa. Las modificaciones de contenidos o servicios digitales sujetos a las reglas de los artículos 126 y 126 bis del texto refundido de la Ley General para la Defensa de los Consumidores y Usuarios respetarán los requisitos y derechos establecidos en dichos preceptos.</p>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a href="/">Naps0</a> &nbsp;&middot;&nbsp; <a href="/privacidad.html">Política de privacidad</a> &nbsp;&middot;&nbsp; contact@naps0.com</p>
+  </div>
+</footer>
+
+</body>
+</html>
