@@ -841,31 +841,31 @@
         <div class="meth-n">01</div>
         <div class="meth-title">M&aacute;s all&aacute; de la precisi&oacute;n por clip</div>
         <div class="meth-body">
-          Standard accuracy evaluates pre-segmented clips in isolation.
-          Real monitoring requires detecting <strong>events in a continuous stream</strong> —
-          a harder problem that clip-level accuracy systematically overestimates.
-          Naps0 is evaluated over 200 synthetic streaming episodes using PSDS,
-          the DCASE sound event detection standard (Bilen et al., ICASSP 2020).
+          La precisi&oacute;n est&aacute;ndar eval&uacute;a clips pre-segmentados de forma aislada.
+          La monitorizaci&oacute;n real exige detectar <strong>eventos en un flujo continuo</strong> &mdash;
+          un problema m&aacute;s dif&iacute;cil que la precisi&oacute;n por clip subestima sistem&aacute;ticamente.
+          Naps0 se eval&uacute;a sobre 200 episodios de streaming sint&eacute;tico usando PSDS,
+          el est&aacute;ndar DCASE de detecci&oacute;n de eventos sonoros (Bilen et al., ICASSP 2020).
         </div>
       </div>
       <div class="meth-card">
         <div class="meth-n">02</div>
         <div class="meth-title">Independencia del umbral</div>
         <div class="meth-body">
-          Reporting a single F1 at a fixed threshold conceals how the system behaves
-          across its operating range. <strong>PSDS is the area under the PSD-ROC curve</strong>
-          — evaluated across 18 thresholds simultaneously, providing a
-          threshold-independent score that enables genuine system comparison.
+          Reportar un F1 &uacute;nico a un umbral fijo oculta el comportamiento del sistema
+          en todo su rango de operaci&oacute;n. <strong>PSDS es el &aacute;rea bajo la curva PSD-ROC</strong>
+          &mdash; evaluada simult&aacute;neamente en 18 umbrales, proporcionando una
+          puntuaci&oacute;n independiente del umbral que permite comparaciones reales entre sistemas.
         </div>
       </div>
       <div class="meth-card">
         <div class="meth-n">03</div>
         <div class="meth-title">Auditor&iacute;a de etiquetas</div>
         <div class="meth-body">
-          Non-clinical crowdsourced datasets contain mislabeled clips that inflate metrics.
-          We apply an acoustic criterion combining <strong>F0 profile, spectral centroid,
-          and cross-model agreement</strong> to challenge source labels.
-          91 pain clips were excluded after analysis — criterion documented and reproducible.
+          Los conjuntos de datos de anotaci&oacute;n colectiva no cl&iacute;nica contienen clips mal etiquetados que inflan las m&eacute;tricas.
+          Aplicamos un criterio ac&uacute;stico combinando <strong>perfil de F0, centroide espectral
+          y acuerdo entre modelos</strong> para cuestionar las etiquetas originales.
+          91 clips de dolor fueron excluidos tras el an&aacute;lisis &mdash; criterio documentado y reproducible.
         </div>
       </div>
     </div>
@@ -879,51 +879,51 @@
     <div class="ds-grid rev">
       <div>
         <div class="bar-row">
-          <div class="bar-lbl" data-c="pain">pain</div>
+          <div class="bar-lbl" data-c="pain">Dolor</div>
           <div class="bar-track"><div class="bar-fill" data-c="pain" data-w="66"></div></div>
           <div class="bar-n">809</div>
         </div>
         <div class="bar-row">
-          <div class="bar-lbl" data-c="hunger">hunger</div>
+          <div class="bar-lbl" data-c="hunger">Hambre</div>
           <div class="bar-track"><div class="bar-fill" data-c="hunger" data-w="100"></div></div>
           <div class="bar-n">1,219</div>
         </div>
         <div class="bar-row">
-          <div class="bar-lbl" data-c="discomfort">discomfort</div>
+          <div class="bar-lbl" data-c="discomfort">Incomodidad</div>
           <div class="bar-track"><div class="bar-fill" data-c="discomfort" data-w="76"></div></div>
           <div class="bar-n">933</div>
         </div>
         <div class="bar-row">
-          <div class="bar-lbl" data-c="tired">tired</div>
+          <div class="bar-lbl" data-c="tired">Cansancio</div>
           <div class="bar-track"><div class="bar-fill" data-c="tired" data-w="33"></div></div>
           <div class="bar-n">397</div>
         </div>
         <div class="ds-total">
           <div class="ds-total-lbl">Total</div>
           <div class="ds-total-val">3,358</div>
-          <div class="ds-total-sub">2,387 original · 971 augmented</div>
+          <div class="ds-total-sub">2.387 originales &middot; 971 aumentados</div>
         </div>
       </div>
 
       <div class="ds-text">
         <h3>Cuatro fuentes p&uacute;blicas,<br>un est&aacute;ndar cient&iacute;fico</h3>
         <p>
-          Training data is drawn from four publicly available datasets.
-          Each clip is processed through a <strong>multi-criteria label auditing pipeline</strong>
-          before inclusion — source labels from non-clinical collections are challenged,
-          not accepted at face value.
+          Los datos de entrenamiento proceden de cuatro conjuntos de datos p&uacute;blicos.
+          Cada clip pasa por una <strong>pipeline de auditor&iacute;a multicriteria de etiquetas</strong>
+          antes de su inclusi&oacute;n &mdash; las etiquetas originales de colecciones no cl&iacute;nicas
+          se cuestionan, no se aceptan sin m&aacute;s.
         </p>
         <p>
-          The <strong>validation set is fixed, original clips only</strong>,
-          never augmented, never modified.
-          Train/validation leakage was identified and corrected: 86 Dunstan clips
-          were removed from the validation set (val_set_fixed_v3, 204 clips, zero leakage).
+          El <strong>conjunto de validaci&oacute;n es fijo, solo clips originales</strong>,
+          nunca aumentados, nunca modificados.
+          Se identific&oacute; y corrigi&oacute; el leakage entre entrenamiento y validaci&oacute;n: 86 clips de Dunstan
+          fueron eliminados del conjunto de validaci&oacute;n (val_set_fixed_v3, 204 clips, cero leakage).
         </p>
         <ul class="src-list">
-          <li>DonateACry corpus — MIT License</li>
+          <li>DonateACry corpus &mdash; Licencia MIT</li>
           <li>Dunstan Baby Language</li>
           <li>Kaggle BabyCry Sense</li>
-          <li>Mendeley 3-class dataset — CC-BY</li>
+          <li>Mendeley dataset 3 clases &mdash; CC-BY</li>
         </ul>
       </div>
     </div>
@@ -938,27 +938,28 @@
         <p class="sec-label" style="margin-bottom:1.5rem;">Investigaci&oacute;n abierta</p>
         <h2>Investigaci&oacute;n<br>abierta</h2>
         <p>
-          Manuscript targeting DCASE Workshop 2026 / Interspeech 2027.
-          Covers PSDS evaluation applied to infant cry, scientific label auditing
-          methodology, and on-device deployment design decisions.
+          Manuscrito para DCASE Workshop 2026 / Interspeech 2027.
+          Cubre la evaluaci&oacute;n PSDS aplicada al llanto infantil, la metodolog&iacute;a
+          de auditor&iacute;a cient&iacute;fica de etiquetas y las decisiones de dise&ntilde;o
+          para el despliegue en dispositivo.
         </p>
         <p>
-          Research code, evaluation data, and preprocessing pipelines
-          are publicly available in the GitHub repository.
+          El c&oacute;digo de investigaci&oacute;n, los datos de evaluaci&oacute;n y las pipelines
+          de preprocesamiento est&aacute;n disponibles p&uacute;blicamente en el repositorio GitHub.
         </p>
         <div class="res-links">
           <a href="https://github.com/S3P1/naps0-research" class="res-link" target="_blank">
             <span class="res-link-ico">⌥</span>
             <div>
               <strong>naps0-research</strong>
-              <span>GitHub · Data prep · PSDS results · MIT License</span>
+              <span>GitHub &middot; Preparaci&oacute;n de datos &middot; Resultados PSDS &middot; Licencia MIT</span>
             </div>
           </a>
           <a href="/cdn-cgi/l/email-protection#9eecfbedfbffecfdf6def0ffeeedaeb0fdf1f3" class="res-link">
             <span class="res-link-ico">✉</span>
             <div>
               <strong><span class="__cf_email__" data-cfemail="2b594e584e4a5948436b454a5b581b05484446">[email&#160;protected]</span></strong>
-              <span>Dataset access · Collaboration · Academic inquiries</span>
+              <span>Acceso a datos &middot; Colaboraci&oacute;n &middot; Consultas acad&eacute;micas</span>
             </div>
           </a>
         </div>
