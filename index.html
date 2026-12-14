@@ -7,11 +7,10 @@
   <meta name="description" content="Real-time, privacy-first baby cry monitor for Android. Classifies infant crying into pain, hunger, discomfort and tired — entirely on-device.">
   <meta name="theme-color" content="#020503">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&family=DM+Mono:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
-
   <style>
+    @font-face { font-family:'Inter'; font-style:normal; font-weight:100 900; font-display:swap; src:url('./fonts/inter-var.woff2') format('woff2'); }
+    @font-face { font-family:'DM Mono'; font-style:normal; font-weight:300; font-display:swap; src:url('./fonts/dm-mono-300.woff2') format('woff2'); }
+    @font-face { font-family:'DM Mono'; font-style:normal; font-weight:400; font-display:swap; src:url('./fonts/dm-mono-400.woff2') format('woff2'); }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
@@ -116,19 +115,23 @@
       justify-content: space-between;
     }
 
-    /* Logo — matches _LogoPainter colors exactly */
+    /* Logo -- matches _LogoPainter colors exactly (kerning per-pair @ 58px) */
     .logo {
       font-family: var(--fi);
       font-weight: 900;
-      font-size: 20px;
-      letter-spacing: -1.5px;
+      font-size: 23px;
+      letter-spacing: 0;
+      font-kerning: none;
+      font-optical-sizing: none;
       text-decoration: none;
-      display: flex;
+      display: inline-flex;
+      align-items: baseline;
+      line-height: 1;
     }
-    .logo .n { color: #D4A000; }
-    .logo .a { color: #D4622A; }
-    .logo .p { color: #C0392B; }
-    .logo .s { color: #7B3FA0; }
+    .logo .n { color: #D4A000; margin-right: -0.0606em; }
+    .logo .a { color: #BA4A00; margin-right: -0.0897em; }
+    .logo .p { color: #C0392B; margin-right: -0.0560em; }
+    .logo .s { color: #7B3FA0; margin-right: -0.0600em; }
     .logo .z { color: #FFFFFF; }
 
     .nav-links {
@@ -153,6 +156,7 @@
       display: flex;
       align-items: center;
       padding-top: 52px;
+      text-align: center;
     }
 
     .hero-eyebrow {
@@ -162,6 +166,7 @@
       color: var(--text3);
       margin-bottom: 2rem;
       display: flex;
+      justify-content: center;
       align-items: center;
       gap: 0.75rem;
       opacity: 0;
@@ -175,21 +180,25 @@
       flex-shrink: 0;
     }
 
-    /* Big wordmark — exact same letter colors as logo */
+    /* Big wordmark -- exact same letter colors + kerning as logo */
     .hero-wordmark {
       font-family: var(--fi);
       font-weight: 900;
-      font-size: clamp(80px, 16vw, 160px);
+      font-size: clamp(64px, 13vw, 128px);
       line-height: 0.88;
-      letter-spacing: -0.045em;
+      letter-spacing: 0;
+      font-kerning: none;
+      font-optical-sizing: none;
+      display: inline-flex;
+      align-items: baseline;
       margin-bottom: 2.5rem;
       opacity: 0;
       animation: up 0.7s ease forwards 0.2s;
     }
-    .hero-wordmark .n { color: #D4A000; }
-    .hero-wordmark .a { color: #D4622A; }
-    .hero-wordmark .p { color: #C0392B; }
-    .hero-wordmark .s { color: #7B3FA0; }
+    .hero-wordmark .n { color: #D4A000; margin-right: -0.0606em; }
+    .hero-wordmark .a { color: #BA4A00; margin-right: -0.0897em; }
+    .hero-wordmark .p { color: #C0392B; margin-right: -0.0560em; }
+    .hero-wordmark .s { color: #7B3FA0; margin-right: -0.0600em; }
     .hero-wordmark .z { color: #FFFFFF; }
 
     .hero-body {
@@ -197,7 +206,7 @@
       font-size: 14px;
       color: var(--text2);
       line-height: 1.85;
-      margin-bottom: 3rem;
+      margin: 0 auto 3rem;
       opacity: 0;
       animation: up 0.7s ease forwards 0.35s;
     }
@@ -205,6 +214,7 @@
 
     .hero-actions {
       display: flex;
+      justify-content: center;
       gap: 0.75rem;
       flex-wrap: wrap;
       opacity: 0;
@@ -695,7 +705,7 @@
 <!-- Hero -->
 <section id="hero">
   <div class="wrap">
-    <p class="hero-eyebrow">Para Android &middot; 100% en tu m&oacute;vil &middot; El audio nunca sale de tu tel&eacute;fono</p>
+    <p class="hero-eyebrow">Para Android &middot; 100% en tu m&oacute;vil &middot; El audio nunca sale de tu tel&eacute;fono &middot;</p>
     <h1 class="hero-wordmark">
       <span class="n">N</span><span class="a">a</span><span class="p">p</span><span class="s">s</span><span class="z">0</span>
     </h1>
